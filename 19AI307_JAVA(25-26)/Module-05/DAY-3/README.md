@@ -35,8 +35,8 @@ To write a Java program that demonstrates multithreading by creating a user-defi
  ```
 /*
 Program to implement a Thread Priority Concept using Java
-## Developed by :SAIPRASATH P
-## RegisterNumber: 212224230238
+## Developed by : JAYANI K
+## RegisterNumber: 212224040134
 */
 ```
 
