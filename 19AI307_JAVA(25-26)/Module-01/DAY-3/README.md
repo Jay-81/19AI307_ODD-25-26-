@@ -21,7 +21,7 @@ To write a Java program that calculates the factorial of a given number using a 
  ```
 /*
 Program to implement a Looping Statement using Java
-Developed by: SAIPRASATH P
+Developed by: Jayani K
 RegisterNumber:  212224230238
 */
 ```
